@@ -1,9 +1,9 @@
 <h1>商品一覧</h1>
 
-<form action="{{ route('products.index') }}" method="GET" class="my-3">
+<form action="{{ route('search') }}" method="GET" class="my-3">
     <div class="row align-items-center">
         <div class="col-auto">
-            <input type="text" name="product-name" class="form-control" placeholder="商品名を入力" value="{{ request('product-name') }}">
+            <input type="text" name="product_name" class="form-control" placeholder="商品名を入力" value="{{ request('product_name') }}">
         </div>
 
         <div class="col-auto">
