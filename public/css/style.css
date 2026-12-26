@@ -1,0 +1,253 @@
+.app-header {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.app-footer {
+    text-align: center;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    margin-top: 3rem;
+}
+
+.app-footer-contact {
+    margin-bottom: 1rem;
+}
+
+.app-footer-divider {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.register-form-group {
+    margin-bottom: 1rem;
+}
+
+.register-buttons {
+    margin-bottom: 0;
+}
+
+.login-form-group {
+    margin-bottom: 1rem;
+}
+
+.login-buttons {
+    margin-bottom: 0;
+}
+
+.password-reset-form-group {
+    margin-bottom: 1rem;
+}
+
+.password-reset-buttons {
+    margin-bottom: 0;
+}
+
+.password-confirm-form-group {
+    margin-bottom: 1rem;
+}
+
+.password-confirm-buttons {
+    margin-bottom: 0;
+}
+
+.password-email-form-group {
+    margin-bottom: 1rem;
+}
+
+.password-email-buttons {
+    margin-bottom: 0;
+}
+
+.product-list-title {
+    margin-bottom: 2rem;
+}
+
+.product-list-search {
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+.product-list-table {
+    margin-bottom: 2rem;
+}
+
+.product-detail-title {
+    margin-bottom: 2rem;
+}
+
+.product-detail-info {
+    margin-bottom: 2rem;
+}
+
+.product-detail-like {
+    margin-bottom: 1rem;
+}
+
+.product-detail-like button#like-btn {
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 0.4rem 0.8rem;
+    background-color: transparent;
+}
+
+.product-detail-like i {
+    -webkit-text-stroke: 1px black;
+}
+
+.product-detail-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.purchase-title {
+    margin-bottom: 2rem;
+}
+
+.purchase-image {
+    max-width: 400px;
+    margin-bottom: 1rem;
+}
+
+.purchase-quantity {
+    margin-bottom: 1rem;
+}
+
+.purchase-quantity-input {
+    width: 10%;
+}
+
+.purchase-buttons {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.mypage-title {
+    margin-bottom: 2rem;
+}
+
+.mypage-user-area {
+    margin-bottom: 2rem;
+}
+
+.mypage-edit-area {
+    margin-bottom: 1rem;
+}
+
+.mypage-create-area {
+    text-align: right;
+    margin-bottom: 1rem;
+}
+
+.mypage-product-table {
+    margin-bottom: 2rem;
+}
+
+.mypage-purchase-title {
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+
+.mypage-purchase-table {
+    margin-bottom: 2rem;
+}
+
+.mypage-detail-title {
+    margin-bottom: 2rem;
+}
+
+.mypage-detail-info {
+    margin-bottom: 2rem;
+}
+
+.mypage-detail-image-area {
+    margin-bottom: 2rem;
+}
+
+.mypage-detail-image {
+    max-width: 500px;
+}
+
+.mypage-detail-price {
+    margin-bottom: 2rem;
+}
+
+.mypage-detail-buttons {
+    margin-bottom: 2rem;
+}
+
+.product-edit-title {
+    margin-bottom: 2rem;
+}
+
+.product-edit-form-group {
+    margin-bottom: 1rem;
+}
+
+.product-edit-image-group {
+    display: flex;
+    margin-bottom: 2rem;
+}
+
+.product-edit-image {
+    max-width: 200px;
+}
+
+.product-edit-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.product-create-title {
+    margin-bottom: 2rem;
+}
+
+.product-create-form-group {
+    margin-bottom: 1rem;
+}
+
+.product-create-image-group {
+    margin-bottom: 2rem;
+}
+
+.product-create-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.account-edit-title {
+    margin-bottom: 2rem;
+}
+
+.account-edit-form-group {
+    margin-bottom: 1rem;
+}
+
+.account-edit-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.contact-title {
+    margin-bottom: 2rem;
+}
+
+.contact-form-group {
+    margin-bottom: 1rem;
+}
+
+.contact-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
